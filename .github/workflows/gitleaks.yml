@@ -21,3 +21,5 @@ jobs:
       - uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # the action's default (8.24.3) ignores the [[allowlists]] of .gitleaks.toml
+          GITLEAKS_VERSION: 8.30.1
