@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.3.2 (2026-12-11)
+
+### Changed
+- Updated axios (the only runtime dependency) to 1.22.0, which drops its own `proxy-from-env` dependency. Checked with `scripts/live-check.mjs` against a real account.
+- Development dependencies updated; Dependabot no longer proposes TypeScript major versions until typescript-eslint supports them.
+
 ## 3.3.1 (2026-11-27)
 
 ### Changed
